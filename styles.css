@@ -490,16 +490,18 @@ button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visib
   }
 }
 
+
 /* TEMPORARY MOBILE EMBED DIAGNOSTIC */
 @media (max-width: 760px) {
   html,
   body {
-    background: #33251d !important;
+    background: #ff00ff !important;
   }
 
-  .widget {
-    background: rgba(210, 160, 80, 0.18) !important;
-    outline: 2px solid #d6a64d !important;
+  #recipe-widget {
+    background: #00ffff !important;
+    outline: 4px solid #ffff00 !important;
   }
 }
+
 
